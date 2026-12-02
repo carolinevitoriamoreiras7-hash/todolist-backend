@@ -36,7 +36,7 @@ class CampoOrdenacao(str, Enum):
     que seu parâmetro havia sido ignorado
     """
 
-    CRIADO_EM = "CriadoEm"
+    CRIADO_EM = "criadoEm"
     PRAZO= "prazo"
     PRIORIDADE = "prioridade"
 
