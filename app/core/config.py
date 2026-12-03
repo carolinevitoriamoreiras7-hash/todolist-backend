@@ -26,7 +26,7 @@ class Configuracao:
     @classmethod
     def do_ambiente(cls) -> Configuracao:
         """Monta a configuração a partir das variáveis de ambiente."""
-        origens = os.getenv(" CORS_ORIGINS", _ORIGENS_PADRAO)
+        origens = os.getenv("CORS_ORIGINS", _ORIGENS_PADRAO)
         return cls(
             database_url=os.getenv("DATABASE_URL", "").strip(),
             jwt_secret=os.getenv("JWT_SECRET", ""),
